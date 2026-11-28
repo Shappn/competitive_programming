@@ -1,12 +1,11 @@
 #include <bits/stdc++.h>
 
 void solve(){
-    int n,m,a;
-    std::cin >> n >> m>>a;
-    int ans = n*m;
-    std::cout << ans%a<<'\n';
-
-
+    long long  m,n,a;
+    std::cin >> m >> n >> a;
+    long long x = (m+a-1)/a;
+    long long y = (n+a-1)/a;
+    std::cout << x*y << '\n';
 }
 int main(void){
     solve();
