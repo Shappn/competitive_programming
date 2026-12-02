@@ -1,6 +1,7 @@
 #include <bits/stdc++.h>
 
 void solve(){
+   
     long long  m,n,a;
     std::cin >> m >> n >> a;
     long long x = (m+a-1)/a;
