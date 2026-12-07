@@ -3,6 +3,8 @@
 void solve(){
     long long x;
     std::cin >> x;
+    std::cout << (x+4)/5<<'\n';
+
 
 
 }
