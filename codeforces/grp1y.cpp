@@ -1,12 +1,13 @@
+#include <iomanip>
 #include <iostream>
 
 int main() {
-  std::ios::sync_with_stdio(false);
-  std::cin.tie(0);
-  std::cout.tie(0);
-  int a, b, c, d;
+  long long a{}, b{}, c{}, d{};
   std::cin >> a >> b >> c >> d;
-  int mul = a * b * c * d;
 
-  std::cout << mul % 100;
+  long long result{((a % 100) * (b % 100) * (c % 100) * (d % 100)) % 100};
+
+  std::cout << std::setw(2) << std::setfill('0') << result << '\n';
+
+  return 0;
 }
